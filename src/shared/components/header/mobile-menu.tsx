@@ -28,7 +28,7 @@ export default function MobileMenu({
     >
       <div
         className={cn(
-          "bg-neutral-0 relative -left-6 flex w-screen flex-col gap-y-5 px-6 py-8 transition-opacity duration-500 ease-in-out",
+          "bg-neutral-0 relative -mx-6 flex flex-col gap-y-5 px-6 py-8 transition-opacity duration-500 ease-in-out",
           isOpen ? "opacity-100" : "opacity-0",
         )}
       >
@@ -52,7 +52,7 @@ export default function MobileMenu({
       </div>
       <div
         className={cn(
-          "relative -left-6 w-screen flex-1 bg-neutral-950 transition-opacity duration-500 ease-in-out",
+          "relative -mx-6 flex-1 bg-neutral-950 transition-opacity duration-500 ease-in-out",
           isOpen ? "opacity-50" : "opacity-0",
         )}
         aria-hidden="true"
